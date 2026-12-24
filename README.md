@@ -16,14 +16,16 @@ Everything is on the [**Releases page**](https://github.com/runedesk/runedesk-re
 | Platform | RuneDesk Preview 0.2 | RuneDesk 0.1 |
 |---|---|---|
 | Windows 10+ (x64), installer | `runedesk-preview-v<version>-x86_64-pc-windows-msvc-setup.exe` | `RuneDesk-<version>-x64.exe` |
-| Windows 10+ (x64), portable | `runedesk-preview-v<version>-x86_64-pc-windows-msvc-portable.zip` | — |
+| Windows 10+ (x64), portable | `runedesk-preview-v<version>-x86_64-pc-windows-msvc.zip` | — |
 | Debian, Ubuntu | `runedesk-preview-<version>-amd64.deb` | `RuneDesk-<version>-amd64.deb` |
 | Fedora (0.1 also RHEL, openSUSE) | `runedesk-preview-<version>-x86_64.rpm` | `RuneDesk-<version>-x86_64.rpm` |
 | Arch, CachyOS | `runedesk-preview-<version>-x86_64.pkg.tar.zst` | `RuneDesk-<version>-x86_64.pkg.tar.zst` |
 | Other Linux systems | `runedesk-preview-<version>-x86_64.AppImage` | `RuneDesk-<version>-x86_64.AppImage` |
 | macOS 11+, Apple and Intel chips, experimental | `runedesk-preview-<version>-macos-universal.zip` | — |
 
-RuneDesk 0.1 checks this repository for updates and installs them by itself. The preview tells you when there is a new version, and you install it yourself.
+Both versions check this repository for updates. RuneDesk 0.1 installs them by itself. The preview, from 0.2.0-preview.3 on, downloads a new version on Windows and with the AppImage, and asks for a restart. With the packages for Debian, Fedora and Arch and on macOS, it tells you when there is a new version, and you install it yourself.
+
+Every new preview is signed. `checksums.txt.sig` is the signature of `checksums.txt`, and the preview checks both before it installs anything.
 
 ## Links
 
