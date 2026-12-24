@@ -16,7 +16,7 @@ The current version is on the [**Releases page**](https://github.com/runedesk/ru
 | Other Linux systems | `runedesk-app-<version>-x86_64.AppImage` |
 | macOS 11+, Apple and Intel chips, experimental | `runedesk-app-<version>-macos-universal.zip` |
 
-A release also holds files for apps that are already installed. `runedesk-preview` is for the previews of 0.2, and `RuneDesk-0.1.23` is for the old app. You do not need them.
+A release also holds files for apps that are already installed. `runedesk-preview` is for the previews of 0.2, and `RuneDesk-0.1.24` is for the old app. You do not need them.
 
 ## Updates
 
@@ -26,7 +26,7 @@ Every version is signed. `checksums.txt.sig` is the signature of `checksums.txt`
 
 ## RuneDesk 0.1
 
-Version 0.2 is a new app, written in Rust. RuneDesk 0.1 was made with Electron, and its last version is [0.1.23](https://github.com/runedesk/runedesk-releases/releases/tag/v0.1.23). Both can be installed at the same time, and 0.2 offers to import your sessions from 0.1.
+Version 0.2 is a new app, written in Rust. RuneDesk 0.1 was made with Electron, and its last version is [0.1.24](https://github.com/runedesk/runedesk-releases/releases/tag/v0.1.24). Both can be installed at the same time, and 0.2 offers to import your sessions from 0.1.
 
 ## Links
 
