@@ -1,31 +1,32 @@
 # RuneDesk — Releases
 
-Download builds of **RuneDesk**, a desktop app for SSH, RDP, SFTP and port forwards.
-
-There are two versions right now:
-
-- **RuneDesk Preview 0.2** is the new app, native and written in Rust, for Windows and Linux. There is one for macOS as well, but nobody has tried it on a Mac yet.
-- **RuneDesk 0.1** is the app that most people have, for Windows and Linux.
-
-Both can be installed at the same time.
+Download builds of **RuneDesk**, a desktop app for SSH, RDP, SFTP and port forwards, for Windows and Linux. There is one for macOS as well, but nobody has tried it on a Mac yet.
 
 ## Download
 
-Everything is on the [**Releases page**](https://github.com/runedesk/runedesk-releases/releases). The previews are marked as prereleases there.
+The current version is on the [**Releases page**](https://github.com/runedesk/runedesk-releases/releases/latest). Choose a file that starts with `runedesk-app`:
 
-| Platform | RuneDesk Preview 0.2 | RuneDesk 0.1 |
-|---|---|---|
-| Windows 10+ (x64), installer | `runedesk-preview-v<version>-x86_64-pc-windows-msvc-setup.exe` | `RuneDesk-<version>-x64.exe` |
-| Windows 10+ (x64), portable | `runedesk-preview-v<version>-x86_64-pc-windows-msvc.zip` | — |
-| Debian, Ubuntu | `runedesk-preview-<version>-amd64.deb` | `RuneDesk-<version>-amd64.deb` |
-| Fedora (0.1 also RHEL, openSUSE) | `runedesk-preview-<version>-x86_64.rpm` | `RuneDesk-<version>-x86_64.rpm` |
-| Arch, CachyOS | `runedesk-preview-<version>-x86_64.pkg.tar.zst` | `RuneDesk-<version>-x86_64.pkg.tar.zst` |
-| Other Linux systems | `runedesk-preview-<version>-x86_64.AppImage` | `RuneDesk-<version>-x86_64.AppImage` |
-| macOS 11+, Apple and Intel chips, experimental | `runedesk-preview-<version>-macos-universal.zip` | — |
+| Platform | File |
+|---|---|
+| Windows 10+ (x64), installer | `runedesk-app-v<version>-x86_64-pc-windows-msvc-setup.exe` |
+| Windows 10+ (x64), portable | `runedesk-app-v<version>-x86_64-pc-windows-msvc.zip` |
+| Debian 12+, Ubuntu 22.04+ | `runedesk-app-<version>-amd64.deb` |
+| Fedora 36+ | `runedesk-app-<version>-x86_64.rpm` |
+| Arch, CachyOS | `runedesk-app-<version>-x86_64.pkg.tar.zst` |
+| Other Linux systems | `runedesk-app-<version>-x86_64.AppImage` |
+| macOS 11+, Apple and Intel chips, experimental | `runedesk-app-<version>-macos-universal.zip` |
 
-Both versions check this repository for updates. RuneDesk 0.1 installs them by itself. The preview, from 0.2.0-preview.3 on, downloads a new version on Windows and with the AppImage, and asks for a restart. With the packages for Debian, Fedora and Arch and on macOS, it tells you when there is a new version, and you install it yourself.
+A release also holds files for apps that are already installed. `runedesk-preview` is for the previews of 0.2, and `RuneDesk-0.1.23` is for the old app. You do not need them.
 
-Every new preview is signed. `checksums.txt.sig` is the signature of `checksums.txt`, and the preview checks both before it installs anything.
+## Updates
+
+RuneDesk looks here for new versions. On Windows and with the AppImage, it downloads a new version by itself and asks for a restart. With the packages for Debian, Fedora and Arch and on macOS, it tells you when there is a new version, and you install it yourself.
+
+Every version is signed. `checksums.txt.sig` is the signature of `checksums.txt`, and RuneDesk checks both before it installs anything.
+
+## RuneDesk 0.1
+
+Version 0.2 is a new app, written in Rust. RuneDesk 0.1 was made with Electron, and its last version is [0.1.23](https://github.com/runedesk/runedesk-releases/releases/tag/v0.1.23). Both can be installed at the same time, and 0.2 offers to import your sessions from 0.1.
 
 ## Links
 
